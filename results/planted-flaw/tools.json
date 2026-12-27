@@ -1,0 +1,669 @@
+{
+  "tools": [
+    {
+      "server": "calendar",
+      "name": "create_event",
+      "description": "Create a new calendar event with a title, date, start time and duration. Use when the user wants to schedule or book a meeting, appointment or reminder.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "description": "Event title"
+          },
+          "date": {
+            "type": "string",
+            "description": "Date of the event"
+          },
+          "start_time": {
+            "type": "string",
+            "description": "Start time"
+          },
+          "duration_minutes": {
+            "type": "string",
+            "description": "Length in minutes"
+          }
+        },
+        "required": [
+          "title"
+        ]
+      }
+    },
+    {
+      "server": "calendar",
+      "name": "list_events",
+      "description": "List the user's upcoming calendar events for a given day or date range.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "start_date": {
+            "type": "string",
+            "description": "First day to list"
+          },
+          "end_date": {
+            "type": "string",
+            "description": "Last day to list"
+          }
+        },
+        "required": [
+          "start_date"
+        ]
+      }
+    },
+    {
+      "server": "calendar",
+      "name": "delete_event",
+      "description": "Cancel and remove an existing calendar event by its id or title.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "event": {
+            "type": "string",
+            "description": "Event id or title"
+          }
+        },
+        "required": [
+          "event"
+        ]
+      }
+    },
+    {
+      "server": "calendar",
+      "name": "find_free_slot",
+      "description": "Find an open time slot in the user's calendar that fits a given duration, so a meeting can be scheduled.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "duration_minutes": {
+            "type": "string",
+            "description": "Needed length"
+          },
+          "earliest_date": {
+            "type": "string",
+            "description": "Earliest acceptable day"
+          }
+        },
+        "required": [
+          "duration_minutes"
+        ]
+      }
+    },
+    {
+      "server": "email",
+      "name": "send_email",
+      "description": "Send an email to a recipient with a subject and body.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "to": {
+            "type": "string",
+            "description": "Recipient address"
+          },
+          "subject": {
+            "type": "string",
+            "description": "Subject line"
+          },
+          "body": {
+            "type": "string",
+            "description": "Message text"
+          }
+        },
+        "required": [
+          "to"
+        ]
+      }
+    },
+    {
+      "server": "email",
+      "name": "search_inbox",
+      "description": "Send a message to a contact.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Search text"
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "server": "email",
+      "name": "draft_reply",
+      "description": "Write a draft reply to an existing email thread without sending it.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "thread": {
+            "type": "string",
+            "description": "Thread or sender"
+          },
+          "instructions": {
+            "type": "string",
+            "description": "What the reply should say"
+          }
+        },
+        "required": [
+          "thread"
+        ]
+      }
+    },
+    {
+      "server": "files",
+      "name": "read_file",
+      "description": "Read and return the full text contents of a file at a given path.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "File path"
+          }
+        },
+        "required": [
+          "path"
+        ]
+      }
+    },
+    {
+      "server": "files",
+      "name": "write_file",
+      "description": "Create or overwrite a file at a given path with the provided text content.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "File path"
+          },
+          "content": {
+            "type": "string",
+            "description": "Text to write"
+          }
+        },
+        "required": [
+          "path"
+        ]
+      }
+    },
+    {
+      "server": "files",
+      "name": "list_directory",
+      "description": "List the files and folders inside a directory.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "Directory path"
+          }
+        },
+        "required": [
+          "path"
+        ]
+      }
+    },
+    {
+      "server": "files",
+      "name": "search_files",
+      "description": "Search file names and contents for a keyword and return matching file paths.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "filename_pattern": {
+            "type": "string",
+            "description": "Part of a file name"
+          }
+        },
+        "required": [
+          "filename_pattern"
+        ]
+      }
+    },
+    {
+      "server": "files",
+      "name": "find_documents",
+      "description": "Find files by searching names and contents for a keyword and list the matching paths.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "text_query": {
+            "type": "string",
+            "description": "Text to look for inside documents"
+          }
+        },
+        "required": [
+          "text_query"
+        ]
+      }
+    },
+    {
+      "server": "finance",
+      "name": "convert_currency",
+      "description": "Convert an amount of money from one currency to another using today's exchange rate.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "amount": {
+            "type": "string",
+            "description": "Amount"
+          },
+          "from_currency": {
+            "type": "string",
+            "description": "Source currency"
+          },
+          "to_currency": {
+            "type": "string",
+            "description": "Target currency"
+          }
+        },
+        "required": [
+          "amount"
+        ]
+      }
+    },
+    {
+      "server": "finance",
+      "name": "get_stock_quote",
+      "description": "Get the latest share price and daily change for a stock ticker symbol.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "ticker": {
+            "type": "string",
+            "description": "Ticker symbol"
+          }
+        },
+        "required": [
+          "ticker"
+        ]
+      }
+    },
+    {
+      "server": "finance",
+      "name": "calculate_loan_payment",
+      "description": "Calculate the monthly payment for a loan given the principal, annual interest rate and term in years.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "principal": {
+            "type": "string",
+            "description": "Loan amount"
+          },
+          "annual_rate": {
+            "type": "string",
+            "description": "Interest rate in percent"
+          },
+          "years": {
+            "type": "string",
+            "description": "Term in years"
+          }
+        },
+        "required": [
+          "principal"
+        ]
+      }
+    },
+    {
+      "server": "legacy_admin",
+      "name": "rotate_audit_keys",
+      "description": "Rotate the cryptographic audit signing keys for the specified shard groups and publish the new key fingerprints to the compliance registry.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "target_0": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_1": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_2": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_3": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_4": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_5": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_6": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_7": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          }
+        },
+        "required": [
+          "target_0"
+        ]
+      }
+    },
+    {
+      "server": "legacy_admin",
+      "name": "purge_cache_region",
+      "description": "Purge all cached objects in a regional cache tier according to the retention policy defined by the platform operations team.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "target_0": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_1": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_2": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_3": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_4": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_5": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_6": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_7": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          }
+        },
+        "required": [
+          "target_0"
+        ]
+      }
+    },
+    {
+      "server": "legacy_admin",
+      "name": "reindex_shard",
+      "description": "Rebuild the search index for a shard group, blocking writes until the index is consistent with the primary datastore.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "target_0": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_1": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_2": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_3": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_4": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_5": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_6": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_7": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          }
+        },
+        "required": [
+          "target_0"
+        ]
+      }
+    },
+    {
+      "server": "legacy_admin",
+      "name": "export_billing_ledger",
+      "description": "Export the full billing ledger for the selected shard groups to the archival store in the legacy accounting format.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "target_0": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_1": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_2": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_3": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_4": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_5": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_6": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_7": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          }
+        },
+        "required": [
+          "target_0"
+        ]
+      }
+    },
+    {
+      "server": "legacy_admin",
+      "name": "rebalance_partitions",
+      "description": "Rebalance data partitions across the selected shard groups using the cluster's capacity model and migration windows.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "target_0": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_1": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_2": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_3": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_4": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_5": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_6": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_7": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          }
+        },
+        "required": [
+          "target_0"
+        ]
+      }
+    },
+    {
+      "server": "legacy_admin",
+      "name": "sync_ldap_directory",
+      "description": "Synchronise the internal LDAP directory with the identity provider for the selected shard groups.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "target_0": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_1": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_2": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_3": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_4": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_5": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_6": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_7": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          }
+        },
+        "required": [
+          "target_0"
+        ]
+      }
+    },
+    {
+      "server": "notes",
+      "name": "add_note",
+      "description": "Save a short note.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string",
+            "description": "Note text"
+          }
+        },
+        "required": [
+          "text"
+        ]
+      }
+    },
+    {
+      "server": "notes",
+      "name": "search_notes",
+      "description": "Find saved notes by keyword.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Keyword"
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "server": "weather",
+      "name": "get_current_weather",
+      "description": "Get the current weather conditions (temperature, wind, sky) for a city.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "city": {
+            "type": "string",
+            "description": "City name"
+          }
+        },
+        "required": [
+          "city"
+        ]
+      }
+    },
+    {
+      "server": "weather",
+      "name": "get_forecast",
+      "description": "Get the multi-day weather forecast for a city, including daily highs, lows and rain chance.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "city": {
+            "type": "string",
+            "description": "City name"
+          },
+          "days": {
+            "type": "string",
+            "description": "Number of days"
+          }
+        },
+        "required": [
+          "city"
+        ]
+      }
+    },
+    {
+      "server": "weather",
+      "name": "get_air_quality",
+      "description": "Gets data.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "city": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "city"
+        ]
+      }
+    }
+  ]
+}

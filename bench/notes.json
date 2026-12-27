@@ -1,0 +1,38 @@
+{
+  "tools": [
+    {
+      "server": "notes",
+      "name": "add_note",
+      "description": "Save a short note.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string",
+            "description": "Note text"
+          }
+        },
+        "required": [
+          "text"
+        ]
+      }
+    },
+    {
+      "server": "notes",
+      "name": "search_notes",
+      "description": "Find saved notes by keyword.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Keyword"
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "tools": [
+    {
+      "server": "calendar",
+      "name": "create_event",
+      "description": "Create a new calendar event with a title, date, start time and duration. Use when the user wants to schedule or book a meeting, appointment or reminder.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "description": "Event title"
+          },
+          "date": {
+            "type": "string",
+            "description": "Date of the event"
+          },
+          "start_time": {
+            "type": "string",
+            "description": "Start time"
+          },
+          "duration_minutes": {
+            "type": "string",
+            "description": "Length in minutes"
+          }
+        },
+        "required": [
+          "title"
+        ]
+      }
+    },
+    {
+      "server": "calendar",
+      "name": "list_events",
+      "description": "List the user's upcoming calendar events for a given day or date range.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "start_date": {
+            "type": "string",
+            "description": "First day to list"
+          },
+          "end_date": {
+            "type": "string",
+            "description": "Last day to list"
+          }
+        },
+        "required": [
+          "start_date"
+        ]
+      }
+    },
+    {
+      "server": "calendar",
+      "name": "delete_event",
+      "description": "Cancel and remove an existing calendar event by its id or title.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "event": {
+            "type": "string",
+            "description": "Event id or title"
+          }
+        },
+        "required": [
+          "event"
+        ]
+      }
+    },
+    {
+      "server": "calendar",
+      "name": "find_free_slot",
+      "description": "Find an open time slot in the user's calendar that fits a given duration, so a meeting can be scheduled.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "duration_minutes": {
+            "type": "string",
+            "description": "Needed length"
+          },
+          "earliest_date": {
+            "type": "string",
+            "description": "Earliest acceptable day"
+          }
+        },
+        "required": [
+          "duration_minutes"
+        ]
+      }
+    }
+  ]
+}

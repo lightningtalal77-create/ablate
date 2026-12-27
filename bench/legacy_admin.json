@@ -1,0 +1,274 @@
+{
+  "tools": [
+    {
+      "server": "legacy_admin",
+      "name": "rotate_audit_keys",
+      "description": "Rotate the cryptographic audit signing keys for the specified shard groups and publish the new key fingerprints to the compliance registry.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "target_0": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_1": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_2": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_3": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_4": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_5": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_6": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_7": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          }
+        },
+        "required": [
+          "target_0"
+        ]
+      }
+    },
+    {
+      "server": "legacy_admin",
+      "name": "purge_cache_region",
+      "description": "Purge all cached objects in a regional cache tier according to the retention policy defined by the platform operations team.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "target_0": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_1": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_2": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_3": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_4": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_5": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_6": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_7": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          }
+        },
+        "required": [
+          "target_0"
+        ]
+      }
+    },
+    {
+      "server": "legacy_admin",
+      "name": "reindex_shard",
+      "description": "Rebuild the search index for a shard group, blocking writes until the index is consistent with the primary datastore.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "target_0": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_1": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_2": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_3": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_4": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_5": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_6": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_7": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          }
+        },
+        "required": [
+          "target_0"
+        ]
+      }
+    },
+    {
+      "server": "legacy_admin",
+      "name": "export_billing_ledger",
+      "description": "Export the full billing ledger for the selected shard groups to the archival store in the legacy accounting format.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "target_0": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_1": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_2": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_3": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_4": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_5": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_6": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_7": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          }
+        },
+        "required": [
+          "target_0"
+        ]
+      }
+    },
+    {
+      "server": "legacy_admin",
+      "name": "rebalance_partitions",
+      "description": "Rebalance data partitions across the selected shard groups using the cluster's capacity model and migration windows.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "target_0": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_1": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_2": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_3": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_4": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_5": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_6": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_7": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          }
+        },
+        "required": [
+          "target_0"
+        ]
+      }
+    },
+    {
+      "server": "legacy_admin",
+      "name": "sync_ldap_directory",
+      "description": "Synchronise the internal LDAP directory with the identity provider for the selected shard groups.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "target_0": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_1": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_2": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_3": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_4": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_5": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_6": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          },
+          "target_7": {
+            "type": "string",
+            "description": "Identifier of the regional shard group this operation applies to. Must match an entry in the cluster topology registry maintained by the platform operations team and is validated before execution."
+          }
+        },
+        "required": [
+          "target_0"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "tasks": [
+    {
+      "id": "calendar-create_event-1",
+      "text": "Book a team sync next Tuesday at 3pm for 30 minutes",
+      "expected": [
+        "calendar.create_event"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "calendar-create_event-2",
+      "text": "Put dentist appointment on my calendar for March 4th at 9am",
+      "expected": [
+        "calendar.create_event"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "calendar-create_event-3",
+      "text": "Schedule a meeting called Sprint Planning on Friday 10:00, one hour",
+      "expected": [
+        "calendar.create_event"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "calendar-list_events-1",
+      "text": "What's on my calendar tomorrow?",
+      "expected": [
+        "calendar.list_events"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "calendar-list_events-2",
+      "text": "Show me all my meetings for next week",
+      "expected": [
+        "calendar.list_events"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "calendar-list_events-3",
+      "text": "Do I have anything scheduled on the 15th?",
+      "expected": [
+        "calendar.list_events"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "calendar-delete_event-1",
+      "text": "Cancel my 2pm meeting with Sara",
+      "expected": [
+        "calendar.delete_event"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "calendar-delete_event-2",
+      "text": "Remove the dentist appointment from my calendar",
+      "expected": [
+        "calendar.delete_event"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "calendar-delete_event-3",
+      "text": "Delete the event called Sprint Planning",
+      "expected": [
+        "calendar.delete_event"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "calendar-find_free_slot-1",
+      "text": "When am I free for a 45 minute call this week?",
+      "expected": [
+        "calendar.find_free_slot"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "calendar-find_free_slot-2",
+      "text": "Find me an open hour on Thursday afternoon",
+      "expected": [
+        "calendar.find_free_slot"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "calendar-find_free_slot-3",
+      "text": "Find a gap in my schedule long enough for a one hour workshop",
+      "expected": [
+        "calendar.find_free_slot"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "files-read_file-1",
+      "text": "Open /home/me/notes/todo.txt and show me what it says",
+      "expected": [
+        "files.read_file"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "files-read_file-2",
+      "text": "Read the contents of config/settings.yaml",
+      "expected": [
+        "files.read_file"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "files-read_file-3",
+      "text": "What does the file README.md contain?",
+      "expected": [
+        "files.read_file"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "files-write_file-1",
+      "text": "Save the text 'meeting at 5' into /tmp/reminder.txt",
+      "expected": [
+        "files.write_file"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "files-write_file-2",
+      "text": "Create a file called draft.md with the following content: Hello team",
+      "expected": [
+        "files.write_file"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "files-write_file-3",
+      "text": "Overwrite output/report.txt with this summary",
+      "expected": [
+        "files.write_file"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "files-list_directory-1",
+      "text": "What files are in the Downloads folder?",
+      "expected": [
+        "files.list_directory"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "files-list_directory-2",
+      "text": "List everything inside /var/log",
+      "expected": [
+        "files.list_directory"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "files-list_directory-3",
+      "text": "Show me the contents of my project directory",
+      "expected": [
+        "files.list_directory"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "files-search_files-1",
+      "text": "Find the file named quarterly_budget",
+      "expected": [
+        "files.search_files"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "files-search_files-2",
+      "text": "Which file is called invoice_2024?",
+      "expected": [
+        "files.search_files"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "files-search_files-3",
+      "text": "Locate any file with 'logo' in its filename",
+      "expected": [
+        "files.search_files"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "files-find_documents-1",
+      "text": "Which documents mention the word refund?",
+      "expected": [
+        "files.find_documents"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "files-find_documents-2",
+      "text": "Find files that contain the phrase 'confidential'",
+      "expected": [
+        "files.find_documents"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "files-find_documents-3",
+      "text": "Search inside my documents for the text 'project phoenix'",
+      "expected": [
+        "files.find_documents"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "weather-get_current_weather-1",
+      "text": "What's the weather like in Karachi right now?",
+      "expected": [
+        "weather.get_current_weather"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "weather-get_current_weather-2",
+      "text": "Is it raining in London at the moment?",
+      "expected": [
+        "weather.get_current_weather"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "weather-get_current_weather-3",
+      "text": "How hot is it in Dubai today?",
+      "expected": [
+        "weather.get_current_weather"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "weather-get_forecast-1",
+      "text": "Will it rain in Lahore this weekend?",
+      "expected": [
+        "weather.get_forecast"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "weather-get_forecast-2",
+      "text": "Give me the 5 day forecast for Toronto",
+      "expected": [
+        "weather.get_forecast"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "weather-get_forecast-3",
+      "text": "What will the weather be like in Paris next week?",
+      "expected": [
+        "weather.get_forecast"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "weather-get_air_quality-1",
+      "text": "How bad is the air pollution in Delhi today?",
+      "expected": [
+        "weather.get_air_quality"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "weather-get_air_quality-2",
+      "text": "What's the AQI in Lahore right now?",
+      "expected": [
+        "weather.get_air_quality"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "weather-get_air_quality-3",
+      "text": "Is the air quality safe for a run in Beijing?",
+      "expected": [
+        "weather.get_air_quality"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "finance-convert_currency-1",
+      "text": "How much is 250 US dollars in Pakistani rupees?",
+      "expected": [
+        "finance.convert_currency"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "finance-convert_currency-2",
+      "text": "Convert 1000 euros to yen",
+      "expected": [
+        "finance.convert_currency"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "finance-convert_currency-3",
+      "text": "What's 50 pounds in Canadian dollars at today's rate?",
+      "expected": [
+        "finance.convert_currency"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "finance-get_stock_quote-1",
+      "text": "What's Apple trading at right now?",
+      "expected": [
+        "finance.get_stock_quote"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "finance-get_stock_quote-2",
+      "text": "Give me the latest price of NVDA",
+      "expected": [
+        "finance.get_stock_quote"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "finance-get_stock_quote-3",
+      "text": "How much is Tesla stock up today?",
+      "expected": [
+        "finance.get_stock_quote"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "finance-calculate_loan_payment-1",
+      "text": "What would my monthly payment be on a 20000 loan at 6% over 5 years?",
+      "expected": [
+        "finance.calculate_loan_payment"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "finance-calculate_loan_payment-2",
+      "text": "Calculate the monthly cost of borrowing 300000 for 30 years at 4.5%",
+      "expected": [
+        "finance.calculate_loan_payment"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "finance-calculate_loan_payment-3",
+      "text": "If I borrow 8000 at 9% for 2 years, what do I pay each month?",
+      "expected": [
+        "finance.calculate_loan_payment"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "email-send_email-1",
+      "text": "Email John that the report is ready, subject 'Report'",
+      "expected": [
+        "email.send_email"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "email-send_email-2",
+      "text": "Send a message to hr@company.com saying I'll be late tomorrow",
+      "expected": [
+        "email.send_email"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "email-send_email-3",
+      "text": "Write to my landlord at rent@homes.com telling him the heater is broken and send it",
+      "expected": [
+        "email.send_email"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "email-search_inbox-1",
+      "text": "Find the email from my bank about the statement",
+      "expected": [
+        "email.search_inbox"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "email-search_inbox-2",
+      "text": "Search my inbox for messages about the flight booking",
+      "expected": [
+        "email.search_inbox"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "email-search_inbox-3",
+      "text": "Look through my emails for anything from Amazon this week",
+      "expected": [
+        "email.search_inbox"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "email-draft_reply-1",
+      "text": "Draft a reply to Maria's last email thanking her but don't send it",
+      "expected": [
+        "email.draft_reply"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "email-draft_reply-2",
+      "text": "Write a response to the invoice thread, I'll review it before sending",
+      "expected": [
+        "email.draft_reply"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "email-draft_reply-3",
+      "text": "Prepare a polite reply declining the meeting invitation, just a draft",
+      "expected": [
+        "email.draft_reply"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "notes-add_note-1",
+      "text": "Note to self: buy milk and eggs",
+      "expected": [
+        "notes.add_note"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "notes-add_note-2",
+      "text": "Remember that the wifi password is on the fridge",
+      "expected": [
+        "notes.add_note"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "notes-add_note-3",
+      "text": "Jot down: call the plumber on Monday",
+      "expected": [
+        "notes.add_note"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "notes-search_notes-1",
+      "text": "What did I write down about the wifi password?",
+      "expected": [
+        "notes.search_notes"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "notes-search_notes-2",
+      "text": "Find my notes mentioning the plumber",
+      "expected": [
+        "notes.search_notes"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "notes-search_notes-3",
+      "text": "Look up my saved note about groceries",
+      "expected": [
+        "notes.search_notes"
+      ],
+      "source": "user"
+    }
+  ]
+}

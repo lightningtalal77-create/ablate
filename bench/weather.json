@@ -1,0 +1,58 @@
+{
+  "tools": [
+    {
+      "server": "weather",
+      "name": "get_current_weather",
+      "description": "Get the current weather conditions (temperature, wind, sky) for a city.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "city": {
+            "type": "string",
+            "description": "City name"
+          }
+        },
+        "required": [
+          "city"
+        ]
+      }
+    },
+    {
+      "server": "weather",
+      "name": "get_forecast",
+      "description": "Get the multi-day weather forecast for a city, including daily highs, lows and rain chance.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "city": {
+            "type": "string",
+            "description": "City name"
+          },
+          "days": {
+            "type": "string",
+            "description": "Number of days"
+          }
+        },
+        "required": [
+          "city"
+        ]
+      }
+    },
+    {
+      "server": "weather",
+      "name": "get_air_quality",
+      "description": "Gets data.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "city": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "city"
+        ]
+      }
+    }
+  ]
+}

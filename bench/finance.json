@@ -1,0 +1,71 @@
+{
+  "tools": [
+    {
+      "server": "finance",
+      "name": "convert_currency",
+      "description": "Convert an amount of money from one currency to another using today's exchange rate.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "amount": {
+            "type": "string",
+            "description": "Amount"
+          },
+          "from_currency": {
+            "type": "string",
+            "description": "Source currency"
+          },
+          "to_currency": {
+            "type": "string",
+            "description": "Target currency"
+          }
+        },
+        "required": [
+          "amount"
+        ]
+      }
+    },
+    {
+      "server": "finance",
+      "name": "get_stock_quote",
+      "description": "Get the latest share price and daily change for a stock ticker symbol.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "ticker": {
+            "type": "string",
+            "description": "Ticker symbol"
+          }
+        },
+        "required": [
+          "ticker"
+        ]
+      }
+    },
+    {
+      "server": "finance",
+      "name": "calculate_loan_payment",
+      "description": "Calculate the monthly payment for a loan given the principal, annual interest rate and term in years.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "principal": {
+            "type": "string",
+            "description": "Loan amount"
+          },
+          "annual_rate": {
+            "type": "string",
+            "description": "Interest rate in percent"
+          },
+          "years": {
+            "type": "string",
+            "description": "Term in years"
+          }
+        },
+        "required": [
+          "principal"
+        ]
+      }
+    }
+  ]
+}

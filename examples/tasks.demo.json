@@ -1,0 +1,196 @@
+{
+  "tasks": [
+    {
+      "id": "notes-add_note-1",
+      "text": "Remember to buy milk",
+      "expected": [
+        "notes.add_note"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "notes-add_note-2",
+      "text": "Write down that the meeting moved to 4pm",
+      "expected": [
+        "notes.add_note"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "notes-add_note-3",
+      "text": "Save a note: call mum on Sunday",
+      "expected": [
+        "notes.add_note"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "notes-list_notes-1",
+      "text": "Show me everything I've saved",
+      "expected": [
+        "notes.list_notes"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "notes-list_notes-2",
+      "text": "List all my notes",
+      "expected": [
+        "notes.list_notes"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "notes-list_notes-3",
+      "text": "What notes do I have?",
+      "expected": [
+        "notes.list_notes"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "notes-search_notes-1",
+      "text": "Find my note about the meeting",
+      "expected": [
+        "notes.search_notes"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "notes-search_notes-2",
+      "text": "Search my notes for milk",
+      "expected": [
+        "notes.search_notes"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "notes-search_notes-3",
+      "text": "Which of my notes mention Sunday?",
+      "expected": [
+        "notes.search_notes"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "calc-add-1",
+      "text": "What is 17 plus 25?",
+      "expected": [
+        "calc.add"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "calc-add-2",
+      "text": "Add 3.5 and 4.25",
+      "expected": [
+        "calc.add"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "calc-add-3",
+      "text": "Sum of 100 and 250",
+      "expected": [
+        "calc.add"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "calc-multiply-1",
+      "text": "What is 12 times 9?",
+      "expected": [
+        "calc.multiply"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "calc-multiply-2",
+      "text": "Multiply 7 by 8",
+      "expected": [
+        "calc.multiply"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "calc-multiply-3",
+      "text": "Compute 15 x 4",
+      "expected": [
+        "calc.multiply"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "calc-convert_units-1",
+      "text": "How many miles is 10 kilometres?",
+      "expected": [
+        "calc.convert_units"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "calc-convert_units-2",
+      "text": "Convert 5 miles to metres",
+      "expected": [
+        "calc.convert_units"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "calc-convert_units-3",
+      "text": "How many km is 2500 metres?",
+      "expected": [
+        "calc.convert_units"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "weather-get_current_weather-1",
+      "text": "What's the weather in Karachi right now?",
+      "expected": [
+        "weather.get_current_weather"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "weather-get_current_weather-2",
+      "text": "Is it raining in London today?",
+      "expected": [
+        "weather.get_current_weather"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "weather-get_current_weather-3",
+      "text": "How hot is it in Dubai at the moment?",
+      "expected": [
+        "weather.get_current_weather"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "weather-get_forecast-1",
+      "text": "Will it rain in Lahore this weekend?",
+      "expected": [
+        "weather.get_forecast"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "weather-get_forecast-2",
+      "text": "Give me the 5 day forecast for Paris",
+      "expected": [
+        "weather.get_forecast"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "weather-get_forecast-3",
+      "text": "What's the weather going to be like in Toronto next week?",
+      "expected": [
+        "weather.get_forecast"
+      ],
+      "source": "user"
+    }
+  ]
+}

@@ -1,0 +1,468 @@
+{
+  "tasks": [
+    {
+      "id": "filesystem-read_text_file-1",
+      "text": "Open src/main.py and show me the code",
+      "expected": [
+        "filesystem.read_text_file"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-read_text_file-2",
+      "text": "What's inside README.md?",
+      "expected": [
+        "filesystem.read_text_file"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-read_multiple_files-1",
+      "text": "Show me package.json and tsconfig.json together",
+      "expected": [
+        "filesystem.read_multiple_files"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-read_multiple_files-2",
+      "text": "Read both config/dev.yaml and config/prod.yaml so we can compare them",
+      "expected": [
+        "filesystem.read_multiple_files"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-write_file-1",
+      "text": "Create notes.txt containing the line 'release on Friday'",
+      "expected": [
+        "filesystem.write_file"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-write_file-2",
+      "text": "Overwrite .env.example with the text PORT=3000",
+      "expected": [
+        "filesystem.write_file"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-append_file-1",
+      "text": "Add the line 'v1.2 shipped' to the end of CHANGELOG.md",
+      "expected": [
+        "filesystem.append_file"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-append_file-2",
+      "text": "Append a new entry 'checked backups' to log.txt without touching what's already there",
+      "expected": [
+        "filesystem.append_file"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-edit_file-1",
+      "text": "In app.py, change the port from 8000 to 8080",
+      "expected": [
+        "filesystem.edit_file"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-edit_file-2",
+      "text": "Rename the function getData to fetchData inside utils.js",
+      "expected": [
+        "filesystem.edit_file"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-create_directory-1",
+      "text": "Make a new folder called assets/icons",
+      "expected": [
+        "filesystem.create_directory"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-create_directory-2",
+      "text": "Set up a tests/fixtures directory",
+      "expected": [
+        "filesystem.create_directory"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-list_directory-1",
+      "text": "What files are in the src folder?",
+      "expected": [
+        "filesystem.list_directory"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-list_directory-2",
+      "text": "Show me what's in the docs directory",
+      "expected": [
+        "filesystem.list_directory"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-directory_tree-1",
+      "text": "Show the whole project structure as a tree, including subfolders",
+      "expected": [
+        "filesystem.directory_tree"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-directory_tree-2",
+      "text": "Give me a recursive view of everything under src",
+      "expected": [
+        "filesystem.directory_tree"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-move_file-1",
+      "text": "Move report.pdf into the archive folder",
+      "expected": [
+        "filesystem.move_file"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-move_file-2",
+      "text": "Rename draft.md to final.md",
+      "expected": [
+        "filesystem.move_file"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-copy_file-1",
+      "text": "Make a backup copy of settings.json called settings.backup.json",
+      "expected": [
+        "filesystem.copy_file"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-copy_file-2",
+      "text": "Duplicate template.html into pages/about.html and keep the original",
+      "expected": [
+        "filesystem.copy_file"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-search_files-1",
+      "text": "Find all files whose name ends in .test.js",
+      "expected": [
+        "filesystem.search_files"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-search_files-2",
+      "text": "Where is the file called docker-compose.yml?",
+      "expected": [
+        "filesystem.search_files"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-get_file_info-1",
+      "text": "How big is video.mp4 and when was it last modified?",
+      "expected": [
+        "filesystem.get_file_info"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "filesystem-get_file_info-2",
+      "text": "When was database.sqlite created?",
+      "expected": [
+        "filesystem.get_file_info"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "memory-create_entities-1",
+      "text": "Remember that Priya is our backend lead",
+      "expected": [
+        "memory.create_entities"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "memory-create_entities-2",
+      "text": "Save a new record for the project called Falcon",
+      "expected": [
+        "memory.create_entities"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "memory-add_observations-1",
+      "text": "Also note on Priya's entry that she prefers code reviews in the morning",
+      "expected": [
+        "memory.add_observations"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "memory-add_observations-2",
+      "text": "Add to what you know about project Falcon that the deadline moved to March",
+      "expected": [
+        "memory.add_observations"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "memory-search_nodes-1",
+      "text": "What do you remember about Priya?",
+      "expected": [
+        "memory.search_nodes"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "memory-search_nodes-2",
+      "text": "Look up anything you saved about the Falcon project",
+      "expected": [
+        "memory.search_nodes"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "memory-read_graph-1",
+      "text": "Show me everything you have remembered so far",
+      "expected": [
+        "memory.read_graph"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "memory-read_graph-2",
+      "text": "Dump your entire memory graph",
+      "expected": [
+        "memory.read_graph"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_status-1",
+      "text": "Which files have I changed or not tracked yet?",
+      "expected": [
+        "git.git_status"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_status-2",
+      "text": "What's the current state of the repository?",
+      "expected": [
+        "git.git_status"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_diff_unstaged-1",
+      "text": "Show the edits I haven't staged yet",
+      "expected": [
+        "git.git_diff_unstaged"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_diff_unstaged-2",
+      "text": "What did I change in the working directory that isn't added?",
+      "expected": [
+        "git.git_diff_unstaged"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_diff_staged-1",
+      "text": "What exactly is about to be committed?",
+      "expected": [
+        "git.git_diff_staged"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_diff_staged-2",
+      "text": "Show the diff of the staged changes",
+      "expected": [
+        "git.git_diff_staged"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_diff-1",
+      "text": "Compare my current branch with main",
+      "expected": [
+        "git.git_diff"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_diff-2",
+      "text": "What's different between this branch and the release branch?",
+      "expected": [
+        "git.git_diff"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_commit-1",
+      "text": "Commit the staged changes with the message 'fix login bug'",
+      "expected": [
+        "git.git_commit"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_commit-2",
+      "text": "Record what's staged as a commit called 'update docs'",
+      "expected": [
+        "git.git_commit"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_add-1",
+      "text": "Stage server.py",
+      "expected": [
+        "git.git_add"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_add-2",
+      "text": "Add all the new files under src to the staging area",
+      "expected": [
+        "git.git_add"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_log-1",
+      "text": "Show the last 10 commits",
+      "expected": [
+        "git.git_log"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_log-2",
+      "text": "Who committed what last week?",
+      "expected": [
+        "git.git_log"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_create_branch-1",
+      "text": "Make a new branch called feature/search from main",
+      "expected": [
+        "git.git_create_branch"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_create_branch-2",
+      "text": "Start a hotfix branch",
+      "expected": [
+        "git.git_create_branch"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_checkout-1",
+      "text": "Switch over to the develop branch",
+      "expected": [
+        "git.git_checkout"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_checkout-2",
+      "text": "Go back to main",
+      "expected": [
+        "git.git_checkout"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_show-1",
+      "text": "What changed in commit a1b2c3d?",
+      "expected": [
+        "git.git_show"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_show-2",
+      "text": "Show me the details of the latest tag",
+      "expected": [
+        "git.git_show"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_branch-1",
+      "text": "Which branches exist?",
+      "expected": [
+        "git.git_branch"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "git-git_branch-2",
+      "text": "List the remote branches",
+      "expected": [
+        "git.git_branch"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "time-get_current_time-1",
+      "text": "What time is it in Tokyo right now?",
+      "expected": [
+        "time.get_current_time"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "time-get_current_time-2",
+      "text": "What's the current time in Karachi?",
+      "expected": [
+        "time.get_current_time"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "time-convert_time-1",
+      "text": "If it's 3pm in London, what time is that in New York?",
+      "expected": [
+        "time.convert_time"
+      ],
+      "source": "user"
+    },
+    {
+      "id": "time-convert_time-2",
+      "text": "Convert 09:30 Karachi time to Berlin time",
+      "expected": [
+        "time.convert_time"
+      ],
+      "source": "user"
+    }
+  ]
+}

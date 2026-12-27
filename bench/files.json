@@ -1,0 +1,93 @@
+{
+  "tools": [
+    {
+      "server": "files",
+      "name": "read_file",
+      "description": "Read and return the full text contents of a file at a given path.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "File path"
+          }
+        },
+        "required": [
+          "path"
+        ]
+      }
+    },
+    {
+      "server": "files",
+      "name": "write_file",
+      "description": "Create or overwrite a file at a given path with the provided text content.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "File path"
+          },
+          "content": {
+            "type": "string",
+            "description": "Text to write"
+          }
+        },
+        "required": [
+          "path"
+        ]
+      }
+    },
+    {
+      "server": "files",
+      "name": "list_directory",
+      "description": "List the files and folders inside a directory.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "Directory path"
+          }
+        },
+        "required": [
+          "path"
+        ]
+      }
+    },
+    {
+      "server": "files",
+      "name": "search_files",
+      "description": "Search file names and contents for a keyword and return matching file paths.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "filename_pattern": {
+            "type": "string",
+            "description": "Part of a file name"
+          }
+        },
+        "required": [
+          "filename_pattern"
+        ]
+      }
+    },
+    {
+      "server": "files",
+      "name": "find_documents",
+      "description": "Find files by searching names and contents for a keyword and list the matching paths.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "text_query": {
+            "type": "string",
+            "description": "Text to look for inside documents"
+          }
+        },
+        "required": [
+          "text_query"
+        ]
+      }
+    }
+  ]
+}

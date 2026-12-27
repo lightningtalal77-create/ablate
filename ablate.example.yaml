@@ -1,0 +1,23 @@
+# Example: three local demo MCP servers, offline mock model (pipeline check only).
+# Switch `provider` to anthropic/openai and set the API key env var for real measurements.
+servers:
+  - name: notes
+    command: ${PYTHON}
+    args: [examples/servers/notes_server.py]
+  - name: calc
+    command: ${PYTHON}
+    args: [examples/servers/calc_server.py]
+  - name: weather
+    command: ${PYTHON}
+    args: [examples/servers/weather_server.py]
+model:
+  provider: mock
+  name: mock
+generator:
+  provider: mock
+  name: mock
+tasks_file: examples/tasks.demo.json
+reps: 3
+workers: 1
+out_dir: runs
+cache_path: runs/cache.sqlite

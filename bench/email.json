@@ -1,0 +1,67 @@
+{
+  "tools": [
+    {
+      "server": "email",
+      "name": "send_email",
+      "description": "Send an email to a recipient with a subject and body.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "to": {
+            "type": "string",
+            "description": "Recipient address"
+          },
+          "subject": {
+            "type": "string",
+            "description": "Subject line"
+          },
+          "body": {
+            "type": "string",
+            "description": "Message text"
+          }
+        },
+        "required": [
+          "to"
+        ]
+      }
+    },
+    {
+      "server": "email",
+      "name": "search_inbox",
+      "description": "Send a message to a contact.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Search text"
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    },
+    {
+      "server": "email",
+      "name": "draft_reply",
+      "description": "Write a draft reply to an existing email thread without sending it.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "thread": {
+            "type": "string",
+            "description": "Thread or sender"
+          },
+          "instructions": {
+            "type": "string",
+            "description": "What the reply should say"
+          }
+        },
+        "required": [
+          "thread"
+        ]
+      }
+    }
+  ]
+}

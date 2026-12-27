@@ -1,0 +1,243 @@
+{
+  "meta": {
+    "ablate_version": "0.1.0",
+    "provider": "ollama",
+    "model": "huihui_ai/qwen3-vl-abliterated:8b-instruct",
+    "mock": false,
+    "generator_model": "huihui_ai/qwen3-vl-abliterated:8b-instruct",
+    "n_tools": 26,
+    "n_servers": 7,
+    "n_tasks": 60,
+    "n_dev": 40,
+    "n_test": 20,
+    "heldout": true,
+    "reps": 3,
+    "menu_tokens_est": 4787,
+    "model_calls_made": 823,
+    "cache_hits": 257,
+    "baseline_errors": 0,
+    "seconds": 1866.6,
+    "run_name": "bench",
+    "tasks_generated": 0,
+    "tasks_user": 60
+  },
+  "score": {
+    "planted_defect_recall": {
+      "ablate": 0.0,
+      "static_lint": 0.25
+    },
+    "per_defect_type": {
+      "twin": {
+        "tools": [
+          "files.search_files",
+          "files.find_documents"
+        ],
+        "ablate_recall": 0.0,
+        "lint_recall": 0.0
+      },
+      "vague": {
+        "tools": [
+          "weather.get_air_quality"
+        ],
+        "ablate_recall": 0.0,
+        "lint_recall": 1.0
+      },
+      "misleading": {
+        "tools": [
+          "email.search_inbox"
+        ],
+        "ablate_recall": 0.0,
+        "lint_recall": 0.0
+      }
+    },
+    "bloat_tools_found": {
+      "ablate": 1.0,
+      "static_lint": 0.0
+    },
+    "false_positives_on_fine_tools": {
+      "ablate": [],
+      "static_lint": [
+        "notes.add_note"
+      ],
+      "n_fine_tools": 16
+    },
+    "tool_detail": {
+      "calendar.create_event": {
+        "truth": "clean",
+        "ablate_label": "ok",
+        "ablate_flagged": false,
+        "lint_flagged": false
+      },
+      "calendar.list_events": {
+        "truth": "clean",
+        "ablate_label": "ok",
+        "ablate_flagged": false,
+        "lint_flagged": false
+      },
+      "calendar.delete_event": {
+        "truth": "clean",
+        "ablate_label": "ok",
+        "ablate_flagged": false,
+        "lint_flagged": false
+      },
+      "calendar.find_free_slot": {
+        "truth": "clean",
+        "ablate_label": "ok",
+        "ablate_flagged": false,
+        "lint_flagged": false
+      },
+      "files.read_file": {
+        "truth": "clean",
+        "ablate_label": "ok",
+        "ablate_flagged": false,
+        "lint_flagged": false
+      },
+      "files.write_file": {
+        "truth": "clean",
+        "ablate_label": "ok",
+        "ablate_flagged": false,
+        "lint_flagged": false
+      },
+      "files.list_directory": {
+        "truth": "clean",
+        "ablate_label": "ok",
+        "ablate_flagged": false,
+        "lint_flagged": false
+      },
+      "files.search_files": {
+        "truth": "twin",
+        "ablate_label": "ok",
+        "ablate_flagged": false,
+        "lint_flagged": false
+      },
+      "files.find_documents": {
+        "truth": "twin",
+        "ablate_label": "ok",
+        "ablate_flagged": false,
+        "lint_flagged": false
+      },
+      "weather.get_current_weather": {
+        "truth": "clean",
+        "ablate_label": "ok",
+        "ablate_flagged": false,
+        "lint_flagged": false
+      },
+      "weather.get_forecast": {
+        "truth": "clean",
+        "ablate_label": "ok",
+        "ablate_flagged": false,
+        "lint_flagged": false
+      },
+      "weather.get_air_quality": {
+        "truth": "vague",
+        "ablate_label": "ok",
+        "ablate_flagged": false,
+        "lint_flagged": true
+      },
+      "finance.convert_currency": {
+        "truth": "clean",
+        "ablate_label": "ok",
+        "ablate_flagged": false,
+        "lint_flagged": false
+      },
+      "finance.get_stock_quote": {
+        "truth": "clean",
+        "ablate_label": "ok",
+        "ablate_flagged": false,
+        "lint_flagged": false
+      },
+      "finance.calculate_loan_payment": {
+        "truth": "clean",
+        "ablate_label": "ok",
+        "ablate_flagged": false,
+        "lint_flagged": false
+      },
+      "email.send_email": {
+        "truth": "clean",
+        "ablate_label": "ok",
+        "ablate_flagged": false,
+        "lint_flagged": false
+      },
+      "email.search_inbox": {
+        "truth": "misleading",
+        "ablate_label": "ok",
+        "ablate_flagged": false,
+        "lint_flagged": false
+      },
+      "email.draft_reply": {
+        "truth": "clean",
+        "ablate_label": "ok",
+        "ablate_flagged": false,
+        "lint_flagged": false
+      },
+      "notes.add_note": {
+        "truth": "decoy_short",
+        "ablate_label": "ok",
+        "ablate_flagged": false,
+        "lint_flagged": true
+      },
+      "notes.search_notes": {
+        "truth": "clean",
+        "ablate_label": "ok",
+        "ablate_flagged": false,
+        "lint_flagged": false
+      },
+      "legacy_admin.rotate_audit_keys": {
+        "truth": "bloat",
+        "ablate_label": "unused",
+        "ablate_flagged": true,
+        "lint_flagged": false
+      },
+      "legacy_admin.purge_cache_region": {
+        "truth": "bloat",
+        "ablate_label": "unused",
+        "ablate_flagged": true,
+        "lint_flagged": false
+      },
+      "legacy_admin.reindex_shard": {
+        "truth": "bloat",
+        "ablate_label": "unused",
+        "ablate_flagged": true,
+        "lint_flagged": false
+      },
+      "legacy_admin.export_billing_ledger": {
+        "truth": "bloat",
+        "ablate_label": "unused",
+        "ablate_flagged": true,
+        "lint_flagged": false
+      },
+      "legacy_admin.rebalance_partitions": {
+        "truth": "bloat",
+        "ablate_label": "unused",
+        "ablate_flagged": true,
+        "lint_flagged": false
+      },
+      "legacy_admin.sync_ldap_directory": {
+        "truth": "bloat",
+        "ablate_label": "unused",
+        "ablate_flagged": true,
+        "lint_flagged": false
+      }
+    }
+  },
+  "slim": {
+    "label": "test",
+    "acc_before": 1.0,
+    "acc_after": 1.0,
+    "delta": {
+      "n_tasks": 20,
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+    },
+    "verdict": "no_regression",
+    "tokens_before_est": 4787,
+    "tokens_after_est": 1462,
+    "tokens_saved_pct": 69.4589513265093,
+    "token_ok": true,
+    "measured_input_tokens_before": 4555.05,
+    "measured_input_tokens_after": 1849.05,
+    "n_tasks": 20,
+    "errors": 0
+  }
+}

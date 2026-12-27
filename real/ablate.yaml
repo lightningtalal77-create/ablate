@@ -1,0 +1,29 @@
+# Four official MCP reference servers, measured with a local model via Ollama (free, no API key).
+# Install once:  npm install @modelcontextprotocol/server-filesystem @modelcontextprotocol/server-memory
+#                pip install mcp-server-git mcp-server-time "mcp>=1.2,<2"
+servers:
+  - name: filesystem
+    command: node
+    args: [node_modules/@modelcontextprotocol/server-filesystem/dist/index.js, sandbox]
+  - name: memory
+    command: node
+    args: [node_modules/@modelcontextprotocol/server-memory/dist/index.js]
+  - name: git
+    command: ${PYTHON}
+    args: [-m, mcp_server_git, --repository, repo]
+  - name: time
+    command: ${PYTHON}
+    args: [-m, mcp_server_time]
+model:
+  provider: ollama
+  name: huihui_ai/qwen3-vl-abliterated:8b-instruct
+  num_ctx: 16384
+generator:
+  provider: ollama
+  name: huihui_ai/qwen3-vl-abliterated:8b-instruct
+  num_ctx: 16384
+tasks_file: tasks.json
+reps: 3
+workers: 1
+out_dir: runs
+cache_path: runs/cache.sqlite
